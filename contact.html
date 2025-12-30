@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contactez CADHOUSE pour votre projet architectural partout en France. Premier rendez-vous gratuit. Devis personnalisé sous 24h. Tél : 06 10 96 36 89">
+    <title>Contact — CADHOUSE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-container">
+            <a href="index.html" class="logo">CADHOUSE</a>
+            <nav class="nav">
+                <a href="index.html">Accueil</a>
+                <a href="services.html">Services</a>
+                <a href="realisations.html">Réalisations</a>
+                <a href="apropos.html">À propos</a>
+                <a href="contact.html" class="btn-contact">Contact</a>
+            </nav>
+            <button class="burger" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <div class="mobile-menu">
+        <nav class="mobile-nav">
+            <a href="index.html">Accueil</a>
+            <a href="services.html">Services</a>
+            <a href="realisations.html">Réalisations</a>
+            <a href="apropos.html">À propos</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </div>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <h1 class="page-title">Contactez-nous</h1>
+                <p class="page-subtitle">Parlons de votre projet architectural</p>
+            </div>
+        </section>
+
+        <section class="contact-content">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h2>Nos coordonnées</h2>
+                        
+                        <div class="info-block">
+                            <h3>Adresse</h3>
+                            <p>
+                                <strong>CADHOUSE</strong><br>
+                                4 Rue Simone de Beauvoir<br>
+                                67380 Lingolsheim<br>
+                                France
+                            </p>
+                        </div>
+
+                        <div class="info-block">
+                            <h3>Téléphone</h3>
+                            <p><a href="tel:0610963689">06 10 96 36 89</a></p>
+                            <p class="info-note">Du lundi au vendredi, 9h-18h</p>
+                        </div>
+
+                        <div class="info-block">
+                            <h3>Email</h3>
+                            <p><a href="mailto:contact.microcad@gmail.com">contact.microcad@gmail.com</a></p>
+                            <p class="info-note">Réponse sous 24h ouvrées</p>
+                        </div>
+
+                        <div class="info-block">
+                            <h3>Zone d'intervention</h3>
+                            <p>Toute la France</p>
+                            <p class="info-note">Nous accompagnons vos projets sur l'ensemble du territoire français</p>
+                        </div>
+
+                        <div class="info-block reassurance">
+                            <h3>Premier rendez-vous</h3>
+                            <p>✓ Gratuit et sans engagement<br>
+                            ✓ Analyse de faisabilité<br>
+                            ✓ Estimation budgétaire indicative<br>
+                            ✓ Conseils personnalisés</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-wrapper">
+                        <h2>Formulaire de contact</h2>
+                        <p class="form-intro">Remplissez ce formulaire pour nous présenter votre projet. Nous vous recontacterons dans les plus brefs délais.</p>
+                        
+                        <form class="contact-form" id="contactForm">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="nom">Nom complet *</label>
+                                    <input type="text" id="nom" name="nom" required>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="email">Email *</label>
+                                    <input type="email" id="email" name="email" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="telephone">Téléphone *</label>
+                                    <input type="tel" id="telephone" name="telephone" required>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="type-projet">Type de projet *</label>
+                                    <select id="type-projet" name="type-projet" required>
+                                        <option value="">Sélectionnez...</option>
+                                        <option value="construction">Construction neuve</option>
+                                        <option value="extension">Extension</option>
+                                        <option value="renovation">Rénovation</option>
+                                        <option value="amenagement">Aménagement intérieur</option>
+                                        <option value="permis">Permis de construire</option>
+                                        <option value="declaration">Déclaration préalable</option>
+                                        <option value="autre">Autre</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="localisation">Localisation du projet</label>
+                                    <input type="text" id="localisation" name="localisation" placeholder="Ville, département">
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="budget">Budget estimatif</label>
+                                    <select id="budget" name="budget">
+                                        <option value="">Sélectionnez...</option>
+                                        <option value="moins-50k">Moins de 50 000€</option>
+                                        <option value="50k-100k">50 000€ - 100 000€</option>
+                                        <option value="100k-200k">100 000€ - 200 000€</option>
+                                        <option value="200k-500k">200 000€ - 500 000€</option>
+                                        <option value="plus-500k">Plus de 500 000€</option>
+                                        <option value="non-defini">Non défini</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="delai">Délai souhaité</label>
+                                    <select id="delai" name="delai">
+                                        <option value="">Sélectionnez...</option>
+                                        <option value="urgent">Urgent (moins de 3 mois)</option>
+                                        <option value="court">Court terme (3-6 mois)</option>
+                                        <option value="moyen">Moyen terme (6-12 mois)</option>
+                                        <option value="long">Long terme (plus d'1 an)</option>
+                                        <option value="flexible">Flexible</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group full-width">
+                                    <label for="message">Décrivez votre projet *</label>
+                                    <textarea id="message" name="message" rows="6" required placeholder="Parlez-nous de votre projet, vos besoins, vos contraintes..."></textarea>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group checkbox-group">
+                                    <label>
+                                        <input type="checkbox" name="rgpd" required>
+                                        <span>J'accepte que mes données soient utilisées pour me recontacter concernant ma demande *</span>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-large">Envoyer ma demande</button>
+                            <p class="form-note">* Champs obligatoires</p>
+                        </form>
+
+                        <div class="form-success" id="formSuccess" style="display: none;">
+                            <h3>✓ Message envoyé avec succès</h3>
+                            <p>Nous avons bien reçu votre demande et vous recontacterons dans les plus brefs délais.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="map-section">
+            <div class="container-wide">
+                <h2>Notre localisation</h2>
+                <div class="map-wrapper">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2639.0!2d7.6827!3d48.5558!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDjCsDMzJzIwLjkiTiA3wrA0MCc1Ny43IkU!5e0!3m2!1sfr!2sfr!4v1234567890"
+                        width="100%" 
+                        height="450" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>CADHOUSE</h4>
+                    <p>Architecture d'excellence depuis 2015. Nous transformons vos visions en réalités bâties, partout en France.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="realisations.html">Réalisations</a></li>
+                        <li><a href="apropos.html">À propos</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li>4 Rue Simone de Beauvoir</li>
+                        <li>67380 Lingolsheim, France</li>
+                        <li><a href="tel:0610963689">06 10 96 36 89</a></li>
+                        <li><a href="mailto:contact.microcad@gmail.com">contact.microcad@gmail.com</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Horaires</h4>
+                    <ul>
+                        <li>Lundi - Vendredi</li>
+                        <li>9h00 - 18h00</li>
+                        <li>Sur rendez-vous</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 CADHOUSE. Tous droits réservés.</p>
+                <p><a href="#">Mentions légales</a> | <a href="#">Politique de confidentialité</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.4/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.4/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
